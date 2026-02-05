@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 2</title>
+
+    <link 
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+
+    <style>
+        .hero {
+            background-image: url(bg2.jpeg);
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh;
+            position: relative;
+        }
+
+        .overlay {
+            background-color: rgba(o, 0, 0, 0.6);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+
+</head>
+<body>
+<!-- 1. Hero-->
+    <div class="hero">
+    <div 
+        class="overlay d-flex justify-content-center align-items-center text-center"
+    >
+        <div class="text-white">
+            <h1 class="display-5 fw-bold">Selamat Datang!</h1>
+            <p class="fs-5">Belajar Bootstrap jadi mudah dan menyenangkan.</p>
+            <button class="btn btn-primary">Lihat Tabel</button>
+            <button class="btn btn-outline-light"> Daftar</button>
+        </div>
+    </div>
+    </div>
+
+<!-- 2. Breadcrumb -->
+    <div class="container mt-4 img-thumbnail">
+        <nav class="container mt-3">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="#">Home</a></li>
+                <li class="breadcrumb-item"><a href="#">Dasboard</a></li>
+                <li class="breadcrumb-item"><a href="#">Visi Misi</a></li>
+                <li class="breadcrumb-item"><a href="#">Jurusan</a></li>
+                <li class="breadcrumb-item active">Data Siswa 2026</li>
+             </ol>
+        </nav>
+    </div>
+
+<!-- 3. Card -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4 fw-bold">Visi & Misi Lembaga</h2>
+        <div class="row g-4">
+        <div class="col-md-6">
+            <div class="card h-100 border-primary">
+                <div class="card-header bg-primary text-white text-center fw-bold">
+                    VISI SMKN TENGARAN
+                </div>
+                <div class="card-body d-flex align-items-center justify-content-center p-4">
+                    <h3 class="text-center lh-base italic-text">
+                       "Menciptakan Insan Bertaqwa yang Solutif: Santun, Optimis, Lugas, Terampil dan Inovatif, Guna Menjunjung Martabat Bangsa."
+                    </h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-dark">
+                <div class="card-header bg-dark text-white text-center fw-bold">
+                    MISI SMKN TENGARAN
+                </div>
+                <div class="card-body">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex align-items-start border-bottom py-3">
+                            <span class="badge bg-primary rounded-circle me-3">01</span>
+                            <div>Excelent: Meningkatkan pelayanan pada siswa dengan mengedepankan pembelajaran yang berpihak pada siswa</div>
+                        </li>
+                        <li class="list-group-item d-flex align-items-start border-bottom py-3">
+                            <span class="badge bg-primary rounded-circle me-3">02</span>
+                            <div>Smart: Mengembangkan keunggulan dengan mengedepankan sikap mandiri, kreatif dan kolaboratif sesuai dengan profil pelajar pancasila</div>
+                        </li>
+                        <li class="list-group-item d-flex align-items-start border-bottom py-3">
+                            <span class="badge bg-primary rounded-circle me-3">03</span>
+                            <div>Attainable; Mewujudkan sekolah sekolah sebagai wadah kreasi, inovasi untuk pengembangan ilmu pengetahuan dan teknologi.</div>
+                        </li>
+                        <li class="list-group-item d-flex align-items-start border-bottom py-3">
+                            <span class="badge bg-primary rounded-circle me-3">04</span>
+                            <div>Timebound; Menciptakan sekolah yang menerapkan perencanaan berbasis data dan melibatkan seluruh warga sekolah</div>
+                        </li>
+                        <li class="list-group-item d-flex align-items-start border-bottom py-3">
+                            <span class="badge bg-primary rounded-circle me-3">05</span>
+                            <div>Actual; Mendidik dan melatih peserta didik sesuai kebutuhan dunia kerja</div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- 4. Card Group-->
+ <div class="container my-5">
+    <h3 class="text-center mb-4">Ringkasan Angkatan per Jurusan</h3>
+    
+    <div class="row row-cols-1 row-cols-md-3 g-4 mb-4">
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsMb6wqVoo6Rzhjh82BawOZyEGmd71azqg5bk-agA2vw&s=10" class="card-img-top" alt="PPLG">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">RPL</h5>
+                    <p class="card-text small">RPL adalah jurusan yang fokus pada pengembangan, pembuatan, pemeliharaan, dan manajemen perangkat lunak (software).</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 258</p>
+                    <p class="small"><strong>Lab:</strong> 4 Ruangan</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://smkn1tengaran.sch.id/wp-content/uploads/2019/08/LOGO-TKJ.png" class="card-img-top" alt="TJKT">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">TKJ</h5>
+                    <p class="card-text small">TKJ adalah jurusan yang mempelajari tentang perakitan komputer, instalasi sistem operasi, dan pengelolaan jaringan komputer serta internet.</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 185</p>
+                    <p class="small"><strong>Lab:</strong> 3 Ruangan</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://smkn1tengaran.sch.id/wp-content/uploads/2019/08/tg.png" class="card-img-top" alt="KULINER">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">KULINER</h5>
+                    <p class="card-text small">Kuliner atau Tata Boga adalah jurusan yang mempelajari seni mengolah makanan, mulai dari persiapan, teknik memasak, penyajian, hingga manajemen pelayanan makanan.</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 110</p>
+                    <p class="small"><strong>Dapur:</strong> 2 Standar Industri</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQvrCYpVTyUhcAWiWkkRG_zVPp6ktFMPJ2BXfnVBmHZg&s=10" class="card-img-top" alt="BUSANA">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">BUSANA</h5>
+                    <p class="card-text small">Busana adalah jurusan yang mempelajari teknik pembuatan pakaian, desain fashion, dan produksi tekstil.</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 100</p>
+                    <p class="small"><strong>Studio:</strong> 2 Workshop</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0XB2tYRO3ADiktZlFnm4huwh1ortqbKLVnz_bQHjH1g&s=10" class="card-img-top" alt="OTOMOTIF">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">TSM</h5>
+                    <p class="card-text small">TSM adalah jurusan otomotif yang fokus pada teknik perawatan, perbaikan, dan pengoperasian kendaraan darat seperti sepeda motor.</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 150</p>
+                    <p class="small"><strong>Bengkel:</strong> 1 Unit Produksi</p>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100 shadow-sm">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5gdRZp514F474vGXcp_xkW9WHG4aW6NkITLz2TL4JoQ&s=10" class="card-img-top" alt="OTOMOTIF">
+                <div class="card-body">
+                    <h5 class="card-title text-primary fw-bold">TKR</h5>
+                    <p class="card-text small">TKR bisa berarti Teknik Kendaraan Ringan (jurusan SMK) atau Total Knee Replacement (operasi penggantian lutut), tergantung konteksnya; TKR juga merupakan singkatan historis Tentara Keamanan Rakyat, cikal bakal TNI, namun kini lebih sering merujuk pada dua hal utama di atas.</p>
+                    <p class="mb-0 small"><strong>Siswa:</strong> 180</p>
+                    <p class="small"><strong>Bengkel:</strong> 1 Unit Produksi</p>
+                </div>
+            </div>
+        </div>
+    </div>
+  </div>
+<!-- 5. Table, Badges, Pagination -->
+<div class="container text-center ">
+    <h2>Tabel Data Siswa </h2>
+    <p> Kelola status dan administrasi siswa secara real-time</p>
+
+<div class="alert alert-info alert-dismissible fade show" role="alert">
+        <strong>Info!</strong> Klik tombol <strong>Edit</strong> untuk mengubah data profil siswa.
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+
+    <table class="table table-bordered table-striped table-hover ">
+        <thead class="align-middle text-center">
+            <tr class="table-dark ">
+                <th>No</th>
+                <th>Foto</th>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody class="align-middle text-center">
+            <tr>
+                <td>1</td>
+                <td>
+                    <img src="ce1.jpeg" class="rounded-circle" style="max-width: 80px;">
+                </td>
+                <td>Sagita</td>
+                <td>X PPLG 1</td>
+                <td><span class="badge bg-success">Aktif</span></td>
+                <td>
+                    <button class="btn btn-warning btn-sm edit-btn">Edit</button>
+                    <button class="btn btn-danger btn-sm delete-btn">Hapus</button>
+                </td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>
+                    <img src="ce2.jpeg" class="rounded-circle" style="max-width: 80px;">
+                </td>
+                <td>ara</td>
+                <td>X PPLG 2</td>
+                <td><span class="badge bg-warning">Izin</span></td>
+                <td>
+                    <button class="btn btn-warning btn-sm edit-btn">Edit</button>
+                    <button class="btn btn-danger btn-sm delete-btn">Hapus</button>
+                </td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>
+                    <img src="ce3.jpeg" class="rounded-circle" style="max-width: 80px;">
+                </td>
+                <td>tata</td>
+                <td>X PPLG 3</td>
+                <td><span class="badge bg-danger">Tidak Hadir</span></td>
+                <td>
+                    <button class="btn btn-warning btn-sm edit-btn">Edit</button>
+                    <button class="btn btn-danger btn-sm delete-btn">Hapus</button>
+                </td>
+        </tbody>
+    </table>
+    </div>
+
+    <nav class="d-flex justify-content-center mb-3">
+        <ul class="pagination">
+            <li class="page-item disabled">
+                <a class="page-link" href="#">Previous</a>
+            </li>
+            <li class="page-item active">
+                <a class="page-link" href="#">1</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">2</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">3</a>
+            </li>
+            <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="text-center align-middle">
+        <button class="btn btn-primary ">Tambah Data Siswa</button>
+        <button class="btn btn-outline-secondary">Eksplor Ke Excel</button>
+    </div>
+
+    
+</body>
+</html>
